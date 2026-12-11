@@ -6,8 +6,8 @@ Software Engineer & AI Researcher building products at the intersection of code,
 
 ## What I'm building
 
-- **Doable** — Execution system based on neuroscience.
-- **OrionLaunch** — SaaS development studio as a subscription or not?.
+- **Dobly** — Execution system based on neuroscience.
+- **OrionLaunch** — SaaS AI studio as a subscription
 - **IndieCreator.club** — Education & community for indie hackers (EN/ES).
 
 ---
